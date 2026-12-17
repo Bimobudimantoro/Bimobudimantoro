@@ -59,6 +59,4 @@ Running nodes taught me the unglamorous side: uptime, hardware wear, and keeping
 
 ---
 
-> *Sepi di bawah sudah biasa. Maka aku tidak takut sepi di atas.*
->
-> *Loneliness at the bottom taught me not to fear it at the top.*
+> *I don’t care if it’s lonely at the top. It was lonely at the bottom too.*
