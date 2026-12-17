@@ -11,7 +11,7 @@ Indie builder from Lumajang, Indonesia. In Web3 since 2021 as a community modera
 
 ## 👋 Hi
 
-I am a father of two building income from several fronts at once: open-source tools, a personal-finance video series for low salaries, and AI competitions. I love coding and I learn by shipping. My daily driver is an iQOO 11, and most of what I ship is built and tested on it.
+I am a father of two building income from several fronts at once: open-source tools, a personal-finance video series for low salaries, and AI competitions. I love technology, crypto, and coding, and I learn by shipping. Introvert, mostly working in the small hours while the house sleeps. XAU trading on the side. My daily driver is an iQOO 11, and most of what I ship is built and tested on it.
 
 My rule is simple: measured numbers, honest limits, no invented results.
 
@@ -49,6 +49,7 @@ Running nodes taught me the unglamorous side: uptime, hardware wear, and keeping
 - 📱 Tuning local agents on the iQOO 11, prefill and sustained-rate honesty included
 - 🎬 Publishing daily personal-finance reels, Si A versus Si B, concrete numbers only
 - 🤖 Building agent tools that execute tasks with evidence, not template replies
+- 📈 XAU trading on the side, testing my own signal bot with paper data before real money
 
 **More interests**
 
