@@ -56,3 +56,9 @@ Running nodes taught me the unglamorous side: uptime, hardware wear, and keeping
 **More interests**
 
 `Local LLM` `AI Agents` `Offline AI` `Termux` `Android` `Creator Tools` `Personal Finance` `Web3` `Airdrops` `Crypto Trading` `Open Source`
+
+---
+
+> *Sepi di bawah sudah biasa. Maka aku tidak takut sepi di atas.*
+>
+> *Loneliness at the bottom taught me not to fear it at the top.*
