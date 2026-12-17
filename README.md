@@ -13,7 +13,7 @@ Indie builder from Lumajang, Indonesia. In Web3 since 2021 as a community modera
 
 ## 👋 Hi
 
-I am a father of two building income from several fronts at once: open-source tools, a personal-finance video series for low salaries, and AI competitions. I love technology, crypto, and coding, and I learn by shipping. Quiet, solitary, a lone wolf. Mostly working in the small hours while the house sleeps. XAU trading on the side. My daily driver is an iQOO 11, and most of what I ship is built and tested on it.
+I am a father of two building income from several fronts at once: open-source tools, a personal-finance video series for low salaries, and AI competitions. I love technology, crypto, and coding, and I learn by shipping. Quiet, solitary, a lone wolf with high dreams and big goals. Mostly working in the small hours while the house sleeps. XAU trading on the side. My daily driver is an iQOO 11, and most of what I ship is built and tested on it.
 
 My rule is simple: measured numbers, honest limits, no invented results.
 
